@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Abu Bhai Briyani",
+    "slug": "abu-bhai-briyani",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FE0000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.abubhai.briyani"
+    },
+    "android": {
+      "package": "com.abubhai.briyani",
+      "adaptiveIcon": {
+        "backgroundColor": "#FE0000",
+        "foregroundImage": "./assets/logo.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
